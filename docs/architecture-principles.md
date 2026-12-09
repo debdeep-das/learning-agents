@@ -2,7 +2,12 @@
 
 **Repository:** learning-agents  
 **Owner:** Debdeep Das  
-**Status:** Approved baseline
+
+**Version:** 1.1
+
+**Status:** Approved
+
+**Last updated:** 2026-12-09
 
 ## 1. Purpose
 
@@ -10,7 +15,7 @@ The repository contains multiple independent mini-projects exploring agentic AI,
 
 The architecture must support independent experimentation while encouraging reuse of genuinely common engineering capabilities.
 
-The repository should demonstrate sound engineering judgment, architectural thinking and practical implementation skills.
+The repository should demonstrate sound engineering judgement, architectural thinking and practical implementation skills.
 
 ## 2. Repository Organization
 
@@ -44,7 +49,7 @@ Every mini-project must:
 
 A project must not require another mini-project to be installed or running.
 
-Projects may use different frameworks, technologies and architectural approaches where appropriate.
+Projects may use different frameworks, technologies and architectural approaches where appropriate. Experimentation is encouraged, but adopting a framework requires an engineering justification and explicit owner approval (see `AI_WORKING_AGREEMENT.md`, Sections 4 and 9.2, and [Engineering Standards](engineering-standards.md), Section 7).
 
 ## 4. Shared Modules and Code Reuse
 
@@ -111,6 +116,8 @@ The local environment should provide:
 
 External LLM APIs may be used when local inference is impractical or when an external model offers a meaningful learning or technical advantage.
 
+Explicit owner approval is mandatory before using any external LLM provider. Approval is given per project and per provider (see `AI_WORKING_AGREEMENT.md`, Section 5.3).
+
 Applications should use provider abstractions where appropriate to reduce unnecessary coupling to a single model provider.
 
 External model usage must consider:
@@ -137,7 +144,7 @@ Projects should document their execution model:
 | Category | Description |
 | --- | --- |
 | Local-only | Application, computation and models execute locally |
-| Local + API | Application executes locally; external APIs provide model inference or other approved services |
+| Local + API | Application executes locally; owner-approved external APIs provide model inference or other services |
 | Cloud extension | Optional cloud deployment or managed infrastructure |
 
 ## 7. Agentic System Design Principles
@@ -202,6 +209,8 @@ Where relevant, evaluate:
 
 Systems must distinguish successful, partial, inconclusive and failed outcomes where appropriate.
 
+Detailed evaluation requirements are defined in [Engineering Standards](engineering-standards.md), Section 6.
+
 Insufficient evidence must never be represented as verified success.
 
 ## 10. State Management and Recovery
@@ -245,6 +254,8 @@ Each project should demonstrate appropriate engineering discipline:
 
 Testing should cover normal execution, edge cases and failure scenarios.
 
+Detailed standards are defined in [Engineering Standards](engineering-standards.md).
+
 ## 13. Documentation and Architecture Decisions
 
 Each project should document:
@@ -272,7 +283,7 @@ Shared modules will be extracted based on demonstrated reuse.
 
 Integration between mini-projects will be a deliberate exercise rather than a mandatory dependency.
 
-Technology choices should remain open to experimentation, provided the project's objectives, safety boundaries and engineering standards are maintained.
+Technology choices should remain open to experimentation, provided the project's objectives, safety boundaries and engineering standards are maintained. Adopting a framework or major technology still requires an engineering justification and explicit owner approval.
 
 ## 15. Guiding Principles
 
@@ -281,8 +292,18 @@ Technology choices should remain open to experimentation, provided the project's
 3. Explicit dependency boundaries.
 4. Local-first execution.
 5. Bounded agent autonomy.
-6. Measurable quality and reliability.
-7. Human ownership of engineering decisions.
-8. Continuous learning through implementation and review.
+6. Evaluation-first engineering: evaluation is defined before implementation.
+7. Measurable quality and reliability.
+8. Progressive learning: understand the mechanics through handcrafted implementations before adopting frameworks.
+9. Justified, owner-approved framework adoption.
+10. Human ownership of engineering decisions.
+11. Continuous learning through implementation and review.
 
 **The goal is to build understandable, reliable and well-engineered AI systems—not simply demonstrate the use of AI frameworks.**
+
+## Change History
+
+| Version | Date | Status | Summary |
+|---|---|---|---|
+| 1.0 | 2026-11-29 | Approved baseline | Initial architecture principles. |
+| 1.1 | 2026-12-09 | Approved | Made explicit owner approval mandatory for external LLM providers. Required justification and owner approval for framework adoption. Referenced Engineering Standards for evaluation. Added evaluation-first, progressive learning and framework adoption to the guiding principles. |

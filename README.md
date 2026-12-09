@@ -34,6 +34,11 @@ learning-agents/
 | [AI Working Agreement](AI_WORKING_AGREEMENT.md) | How AI assistants work on this repository, and which decisions need human approval |
 | [Architecture Principles](docs/architecture-principles.md) | Repository structure, dependency boundaries and design principles for agentic systems |
 | [Roadmap](ROADMAP.md) | Planned projects and learning objectives |
+| [Engineering Standards](docs/engineering-standards.md) | Engineering practices, including the authoritative AI evaluation requirements and Definition of Done |
+| [Learning Path](docs/learning-path.md) | The five learning stages, learning levels and evidence of learning |
+| [Framework Learning Guide](docs/framework-learning-guide.md) | Detailed reference for learning and comparing agent frameworks |
+
+Governance and learning documents carry a version, status and change history. A status of *Draft — pending owner review* means the content has not yet been approved by the owner. A document's status changes to *Approved* only after the owner explicitly approves it. Approval of a document is not approval to begin implementation.
 
 ## Getting Started
 
@@ -41,4 +46,4 @@ Each project has its own setup instructions in `projects/<project-name>/README.m
 
 ## Status
 
-Early setup. Governance and architecture documents are in place, and no projects exist yet.
+Early setup. Governance, architecture and learning documents are in place, and no projects exist yet.

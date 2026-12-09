@@ -3,7 +3,12 @@
 **Repository:** learning-agents  
 **Owner:** Debdeep Das  
 **AI Assistants:** ChatGPT, Claude Code and other explicitly approved AI coding assistants  
-**Status:** Approved baseline
+
+**Version:** 1.1
+
+**Status:** Approved
+
+**Last updated:** 2026-12-09
 
 ## 1. Purpose
 
@@ -13,7 +18,7 @@ The objective is to use AI as an engineering collaborator, mentor and productivi
 
 The repository is intended to be a collection of independently developed projects exploring agentic AI and modern AI engineering practices.
 
-AI must help the owner become a better engineer, not replace the owner's engineering judgment.
+AI must help the owner become a better engineer, not replace the owner's engineering judgement.
 
 ## 2. Ownership and Responsibilities
 
@@ -108,11 +113,11 @@ Unless there is a compelling technical reason otherwise:
 
 ### 5.3 External LLM Services
 
-External LLM APIs are permitted where required for model inference.
+External LLM APIs are permitted where required for model inference, subject to explicit owner approval.
 
-However:
+Rules:
 
-- Use of external providers requires explicit approval.
+- Explicit owner approval is mandatory before using any external LLM provider. Approval is given per project and per provider; approval for one provider or project does not extend to another.
 - API keys must be stored securely and never committed.
 - Usage, cost and rate limits must be considered.
 - Confidential, proprietary or personal information must not be transmitted.
@@ -183,18 +188,61 @@ For every meaningful implementation, the AI assistant should explain:
 
 The human owner should be able to explain and defend significant engineering and architectural decisions.
 
-## 9. Final Acceptance
+## 9. Learning and Framework Adoption Principles
+
+### 9.1 Progressive Learning
+
+- Every new topic must build on previously understood concepts.
+- Do not introduce abstractions or frameworks before understanding the underlying engineering problem.
+- Each project must reuse and extend relevant knowledge from previous projects.
+- Distinguish between conceptual understanding, implementation experience, and demonstrated mastery.
+
+### 9.2 Framework Adoption
+
+- Experimentation with frameworks is encouraged, but adopting a framework requires an engineering justification and explicit owner approval.
+- Start with handcrafted implementations wherever practical to understand the underlying mechanics.
+- Introduce frameworks only after the equivalent core concepts have been understood.
+- Framework adoption must be justified by a clear engineering benefit.
+- Do not introduce multiple frameworks into a project without an explicit comparative learning objective.
+- Keep framework-specific code and concepts distinguishable from framework-independent architecture.
+- The owner approves framework choices, dependencies, versions, and material architectural changes.
+- Detailed framework engineering rules are defined in `docs/engineering-standards.md`, Section 7. The framework learning sequence is described in `docs/framework-learning-guide.md`.
+
+### 9.3 Evaluation-First Engineering
+
+- Every AI capability must have a defined evaluation approach.
+- Evaluation must be considered during requirements and architecture design, not added after implementation.
+- The evaluation must be defined before implementation begins.
+- Do not treat LLM-generated evaluations as ground truth without independent validation.
+- Detailed evaluation requirements are defined in `docs/engineering-standards.md`, Section 6, which is the authoritative source.
+
+### 9.4 Learning Ownership
+
+- The human owner must understand and be able to explain the architecture and important implementation decisions.
+- AI assistants may explain, propose, implement approved changes, and help evaluate results.
+- AI assistants must not silently select frameworks, change architecture, or expand project scope.
+- Comparative exercises must document trade-offs and the reasoning behind technology choices.
+
+## 10. Final Acceptance
 
 A task is complete only when:
 
-- Agreed requirements are satisfied.
-- Relevant tests and verification have passed.
-- Documentation is updated.
-- Known limitations are recorded.
+- It satisfies the Definition of Done in `docs/engineering-standards.md`, Section 14, which is the authoritative list of completion criteria.
 - The human owner has reviewed and accepted the changes.
 
-## 10. Guiding Principle
+An AI assistant may verify and report whether exit and completion criteria are met, but cannot independently declare a task accepted or complete. Only the human owner can accept a task as complete.
+
+Approval of documentation is not approval to begin implementation.
+
+## 11. Guiding Principle
 
 AI accelerates engineering, but does not own engineering decisions.
 
 The human owner remains accountable for architecture, implementation acceptance, security, cost and the final outcome.
+
+## Change History
+
+| Version | Date | Status | Summary |
+|---|---|---|---|
+| 1.0 | 2026-11-29 | Approved baseline | Initial working agreement. |
+| 1.1 | 2026-12-09 | Approved | Added Section 9 (learning and framework adoption principles). Made explicit owner approval mandatory for external LLM providers. Referenced Engineering Standards for evaluation requirements (Section 6), framework rules (Section 7) and the Definition of Done (Section 14). |
