@@ -1,10 +1,10 @@
 # Engineering Standards
 
-**Version:** 1.1
+**Version:** 1.2
 
 **Status:** Approved
 
-**Last updated:** 2026-12-09
+**Last updated:** 2026-12-10
 
 ## 1. Purpose
 
@@ -33,6 +33,15 @@ The objective is to demonstrate sound engineering judgement and build systems th
 - Handle errors explicitly; do not silently suppress exceptions.
 - Avoid hard-coded credentials, environment-specific values and unexplained constants.
 - Use type annotations and static analysis where supported by the language.
+
+### Version Control
+
+- `main` is always in a working state and is protected: changes reach it only through a pull request, and force-pushes and deletion are blocked.
+- Do all work on a short-lived branch created from an up-to-date `main`, named `<type>/<scope>-<description>`. Types: `feat`, `fix`, `docs`, `chore`, `exp` (experiments, which may never be merged). Example: `feat/p01-agent-loop`.
+- Keep branches small: ideally one or two days of work.
+- Commit in small steps using Conventional Commits (`type(scope): summary`). Each commit should leave the project building with its tests passing.
+- Merge by squash merge, so that each pull request becomes one commit on `main`. Merged branches are deleted.
+- Tag the commit that completes each project milestone (for example, `p01-m2`), so that learning evidence and evaluation baselines are linked to the exact code that produced them.
 
 ## 4. Testing Strategy
 
@@ -256,3 +265,4 @@ Every project should demonstrate not only that an AI system can perform a task, 
 |---|---|---|---|
 | 1.0 | 2026-11-29 | Initial version | Initial engineering standards. |
 | 1.1 | 2026-12-09 | Approved | Added AI Evaluation Standards (Section 6, authoritative for evaluation) and Framework Engineering Standards (Section 7). Distinguished software testing from AI evaluation. Unified the dependency-pinning rule. Made the Definition of Done the authoritative completion criteria. |
+| 1.2 | 2026-12-10 | Approved | Added Version Control standards (Section 3). |
